@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "nombre": "Valentina Ríos",
+    "email": "valentina.rios@example.com",
+    "rol": "admin"
+  },
+  {
+    "id": 2,
+    "nombre": "Tomás Herrera",
+    "email": "tomas.herrera@example.com",
+    "rol": "usuario"
+  },
+  {
+    "id": 3,
+    "nombre": "Lucía Benítez",
+    "email": "lucia.benitez@example.com",
+    "rol": "usuario"
+  },
+  {
+    "id": 4,
+    "nombre": "Mateo Gómez",
+    "email": "mateo.gomez@example.com",
+    "rol": "moderador"
+  },
+  {
+    "id": 5,
+    "nombre": "Camila Duarte",
+    "email": "camila.duarte@example.com",
+    "rol": "usuario"
+  },
+  {
+    "id": 6,
+    "nombre": "Julián Torres",
+    "email": "julian.torres@example.com",
+    "rol": "usuario"
+  },
+  {
+    "id": 7,
+    "nombre": "Sofía Méndez",
+    "email": "sofia.mendez@example.com",
+    "rol": "usuario"
+  },
+  {
+    "id": 8,
+    "nombre": "Agustín Navarro",
+    "email": "agustin.navarro@example.com",
+    "rol": "usuario"
+  },
+  {
+    "id": 9,
+    "nombre": "Martina López",
+    "email": "martina.lopez@example.com",
+    "rol": "admin"
+  },
+  {
+    "id": 10,
+    "nombre": "Bruno Fernández",
+    "email": "bruno.fernandez@example.com",
+    "rol": "usuario"
+  }
+]
